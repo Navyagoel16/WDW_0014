@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Assignment 18</title>
+  <style>
+    body { font-family: serif; max-width: 450px; margin: 20px auto; }
+    header, footer { background: #1f246b; color: white; text-align: center; padding: 10px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    th, td { border: 1px solid #ccc; padding: 5px; }
+    label, input, select, textarea, button { display: block; margin: 5px 0; }
+    textarea { width: 100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main>
+    <h2>Courses and Fees</h2>
+    <table>
+      <caption>Available Courses</caption>
+      <tr>
+        <th scope="col">Course</th>
+        <th scope="col">Seats</th>
+        <th scope="col">Fees</th>
+      </tr>
+      <tr>
+        <td>B.Tech CSE</td>
+        <td>120</td>
+        <td>&#8377;90,000</td>
+      </tr>
+      <tr>
+        <td>BCA</td>
+        <td>60</td>
+        <td>&#8377;45,000</td>
+      </tr>
+    </table>
+
+    <form action="submit.php" method="POST">
+      <fieldset>
+        <legend>Application Form</legend>
+        <label for="name">Name:</label>
+        <input id="name" type="text" required>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" required>
+
+        <label for="course">Course:</label>
+        <select id="course">
+          <option>B.Tech CSE</option>
+          <option>BCA</option>
+        </select>
+
+        <label for="statement">Statement:</label>
+        <textarea id="statement" required></textarea>
+
+        <button type="submit">Apply</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>&copy; 2026 ABC College</footer>
+</body>
+</html>
